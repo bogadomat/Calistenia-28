@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Calistenia 28 días</title>
+<meta name="theme-color" content="#33411f">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -484,6 +489,7 @@ function showTxt(t){openSheet(`<h2>Copia de seguridad</h2><p class="mute">Selecc
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(['hoy','programa','progreso','ejercicios'].includes(h)&&h!==tab){tab=h;render()}});
 const h0=location.hash.slice(1);if(['hoy','programa','progreso','ejercicios'].includes(h0))tab=h0;
 render();
+try{if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 }
 </script>
 </body>
